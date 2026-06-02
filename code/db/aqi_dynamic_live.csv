@@ -1,0 +1,2 @@
+timestamp,city,latitude,longitude,pm10,pm2_5,no2,co,o3,so2,units
+2026-05-06 15:07:32,Chennai,13.08,80.27,20.8,12.5,1.8,194.0,94.0,5.0,μg/m³

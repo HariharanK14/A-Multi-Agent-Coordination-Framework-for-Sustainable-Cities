@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+requests
+scikit-learn
+plotly
+emergentintegrations
+python-dotenv
